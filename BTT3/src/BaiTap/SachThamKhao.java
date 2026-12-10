@@ -27,7 +27,7 @@ public class SachThamKhao extends Sach
 	
 	//Tính tiền sách tham khảo ( cộng thêm thuế)
 	@Override
-	public double TinhThanhTien() 
+	public double tinhThanhTien() 
 	{
 		return SoLuong * DonGia + Thue;
 	}
@@ -39,6 +39,6 @@ public class SachThamKhao extends Sach
 	{
 		super.HienThiThongTin();
 		System.out.println("Giá thuế của sách: " + Thue);
-		System.out.println("Thành tiền (sách tham khảo): " + TinhThanhTien());
+		System.out.println("Thành tiền (sách tham khảo): " + tinhThanhTien());
 	}
 } //end class stkhao

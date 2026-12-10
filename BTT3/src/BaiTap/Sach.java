@@ -1,6 +1,6 @@
 package BaiTap;
 
-public class Sach
+public abstract class Sach implements IThanhTien
 {
 	protected String MaSach;
 	protected String NgayNhap;
@@ -71,12 +71,11 @@ public class Sach
 	}
 	
 	
-	//Thanh tien:
-	public double TinhThanhTien() {
-		return SoLuong * DonGia;
-	}
+	//Phuong thuc Thanh tien:
+	@Override
+	public abstract double tinhThanhTien();
 	
-	//Phuong thuc:
+	//Phuong thuc xuat tt:
 	public void HienThiThongTin() 
 	{
 		System.out.println("Mã sách: " + MaSach);

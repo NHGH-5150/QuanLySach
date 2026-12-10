@@ -22,7 +22,7 @@ public class SachGiaoKhoa extends Sach
 	
 	//tính tiền sách giáo khoa( mới, cũ):
 	@Override
-	public double TinhThanhTien()
+	public double tinhThanhTien()
 	{
 		if(TinhTrang.equalsIgnoreCase("moi")) {
 			return SoLuong * DonGia;
@@ -36,7 +36,7 @@ public class SachGiaoKhoa extends Sach
 	{
 		super.HienThiThongTin();
 		System.out.println("Tình trạng của sách: " + TinhTrang);
-		System.out.println("Thành tiền (Sách giáo khoa): " + TinhThanhTien() );
+		System.out.println("Thành tiền (Sách giáo khoa): " + tinhThanhTien() );
 	}
 	
 	

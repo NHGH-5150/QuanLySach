@@ -19,7 +19,8 @@ public class QuanLy_Sach {
 			System.out.println("5. Tính trung bình cộng đơn giá của sách tham khảo");
 			System.out.println("6. Xuất sách giáo khoa của nhà xuất bản (Nhập tên)");
 			System.out.println("7. Thoát chương trình");
-			System.out.print("Chọn số (1-7): ");
+			System.out.println("8. Tính tổng tiền của tất cả các cuốn sách trong thư viện"); //Yêu cầu 3
+			System.out.print("Chọn số (1-8): ");
 			Chon = scanner.nextInt();
 			scanner.nextLine();
 
@@ -140,9 +141,9 @@ public class QuanLy_Sach {
 					for (int i = 0; i < DanhSachSach.size(); i++) {
 						Sach s = DanhSachSach.get(i);
 						if (s instanceof SachGiaoKhoa) {
-							TongSgk += s.TinhThanhTien();
+							TongSgk += s.tinhThanhTien();
 						} else if (s instanceof SachThamKhao) {
-							TongStk += s.TinhThanhTien();
+							TongStk += s.tinhThanhTien();
 						}
 					}
 					System.out.println("\n- TỔNG THÀNH TIỀN TỪNG LOẠI:");
@@ -193,10 +194,22 @@ public class QuanLy_Sach {
 					break;
 				}
 
-				case 7: {
+				case 7: 
+				{
 					System.out.println("> Đã thoát chương trình");
 					break;
 				}
+				
+				case 8: 
+				{
+					double Tong = 0;
+					for(int i = 0; i < DanhSachSach.size(); i++) {
+						Tong += DanhSachSach.get(i).tinhThanhTien();
+					}
+					System.out.println("\n-> Tổng là: " + Tong);
+					break;
+				}
+				
 
 				default: {
 					System.out.println("> Chọn sai số");
