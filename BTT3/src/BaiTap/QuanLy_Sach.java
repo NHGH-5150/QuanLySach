@@ -26,7 +26,8 @@ public class QuanLy_Sach {
 
 			switch (Chon) 
 			{
-				case 1: {
+				case 1: 
+				{
 					System.out.println("\n- NHẬP SÁCH GIÁO KHOA:");
 					System.out.print("Nhập mã sách: ");
 					String MaSach = scanner.nextLine();
